@@ -10,7 +10,7 @@ function VideoSection() {
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           {/* Left Side - Video */}
           <motion.div 
-            className="w-full aspect-video rounded-2xl overflow-hidden bg-gray-900 relative"
+            className="w-full aspect-video overflow-hidden bg-gray-900 relative"
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
